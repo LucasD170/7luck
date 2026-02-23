@@ -1,0 +1,361 @@
+/* PAGE */
+.page {
+  background: #0f0f0f;
+  color: white;
+  min-height: 100vh;
+}
+
+/* HEADER TRANSPARENT AU DÉPART */
+.site-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 56px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: transparent;
+  z-index: 1000;
+
+  transition: background 0.4s ease, color 0.4s ease;
+}
+
+/* TEXTE BLANC PAR DÉFAUT */
+.brand {
+  font-size: 18px;
+  letter-spacing: 5px;
+  font-weight: 300;
+  text-transform: uppercase;
+  color: white;
+  transition: color 0.4s ease;
+}
+
+/* AU SCROLL */
+.site-header.scrolled {
+  background: white;
+}
+
+.site-header.scrolled .brand {
+  color: black;
+}
+
+/* HERO VIDEO */
+.hero {
+  height: 100vh;
+  width: 100%;
+}
+
+.video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* CONTENU */
+.section {
+  padding: 80px 20px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* ARTICLE */
+.card {
+  background: #151515;
+  border-radius: 16px;
+  padding: 24px;
+  max-width: 420px;
+}
+
+.article {
+  width: 100%;
+  border-radius: 12px;
+}
+
+/* TIMER */
+.timer {
+  font-size: 32px;
+  font-weight: bold;
+  margin-top: 20px;
+  color: #ffcc00;
+  text-align: center;
+}
+
+/* BOUTON */
+.btn {
+  margin-top: 20px;
+  padding: 14px 24px;
+  border-radius: 10px;
+  border: none;
+  background: #ffcc00;
+  color: black;
+  font-weight: bold;
+}
+/* TEXTE ÉDITORIAL LUXE */
+.editorial {
+  max-width: 900px;
+  margin: 120px auto;
+  padding: 0 20px;
+  text-align: center;
+}
+
+.editorial p {
+  font-size: 28px;
+  line-height: 1.4;
+  font-weight: 300;
+  letter-spacing: 0.5px;
+  color: white;
+}
+/* COUNTDOWN SECTION */
+.countdown {
+  margin: 160px auto;
+  text-align: center;
+  color: white;
+}
+
+/* CHIFFRES GÉANTS */
+.countdown-time {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+
+  font-size: 96px;
+  font-weight: 300;
+  letter-spacing: 4px;
+}
+
+/* DEUX-POINTS */
+.countdown-time span:nth-child(2n) {
+  opacity: 0.4;
+}
+
+/* LABELS */
+.countdown-labels {
+  display: flex;
+  justify-content: center;
+  gap: 80px;
+  margin-top: 24px;
+
+  font-size: 14px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  opacity: 0.6;
+}
+
+/* FIN */
+.countdown-ended {
+  font-size: 48px;
+  font-weight: 300;
+  opacity: 0.6;
+}
+/* SECTION AUCTION */
+.auction {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+
+  max-width: 1200px;
+  margin: 200px auto; /* espace AVANT/APRÈS */
+  padding: 0 40px;
+
+  align-items: start; /* IMPORTANT */
+}
+
+/* IMAGE ARTICLE */
+.auction-media img {
+  width: 100%;
+  max-height: 520px;       /* LIMITE LA TAILLE */
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+/* TEXTE À DROITE */
+.auction-info {
+  display: flex;
+  flex-direction: column;
+}
+
+/* TITRE */
+.auction-info h3 {
+  font-size: 32px;
+  font-weight: 400;
+  margin-bottom: 12px;
+}
+
+/* SOUS-TITRE */
+.auction-subtitle {
+  font-size: 16px;
+  opacity: 0.7;
+  margin-bottom: 32px;
+}
+
+/* OWNER */
+.auction-owner {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: white;
+  color: black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+/* PRIX */
+.auction-price {
+  margin-bottom: 40px;
+}
+
+.auction-price span {
+  font-size: 12px;
+  opacity: 0.5;
+}
+
+.auction-price strong {
+  display: block;
+  font-size: 28px;
+  font-weight: 400;
+}
+
+/* BOUTONS */
+.btn.bid {
+  width: 100%;
+  background: white;
+  color: black;
+  margin-bottom: 12px;
+}
+
+.btn.share {
+  width: 100%;
+  background: transparent;
+  color: white;
+  border: 1px solid white;
+}
+
+/* MOBILE */
+@media (max-width: 900px) {
+  .auction {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .auction-media img {
+    max-height: 420px;
+  }
+}
+/* HEXAGRAMME / ORACLE */
+.oracle {
+  max-width: 700px;
+  margin: 140px auto 80px;
+  padding: 0 20px;
+  text-align: center;
+  color: white;
+}
+
+.oracle-title {
+  display: block;
+  font-size: 14px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  opacity: 0.5;
+  margin-bottom: 24px;
+}
+
+.oracle-text {
+  font-size: 20px;
+  line-height: 1.6;
+  font-weight: 300;
+  opacity: 0.9;
+}
+/* ARCHIVE */
+.archive {
+  max-width: 1400px;
+  margin: 200px auto;
+  padding: 0 40px;
+  color: white;
+}
+
+.archive h4 {
+  font-size: 14px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  opacity: 0.5;
+  margin-bottom: 48px;
+  text-align: center;
+}
+
+/* GRILLE 8x8 */
+.archive-grid {
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  gap: 16px;
+}
+
+/* ITEM */
+.archive-item {
+  cursor: pointer;
+}
+
+.archive-thumb {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  background: #111;
+}
+
+.archive-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.archive-item:hover img {
+  transform: scale(1.05);
+}
+
+/* INFOS */
+.archive-info {
+  margin-top: 8px;
+}
+
+.archive-title {
+  display: block;
+  font-size: 12px;
+}
+
+.archive-owner {
+  display: block;
+  font-size: 11px;
+  opacity: 0.5;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1200px) {
+  .archive-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+@media (max-width: 700px) {
+  .archive-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
